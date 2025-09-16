@@ -100,7 +100,7 @@ class InsightGenerator:
 
     async def generate_recommendations(self, insights: List[Dict[str, Any]], 
                                      topics: List[Dict[str, Any]], 
-                                     sentiment: Dict[str, Any]]) -> List[str]:
+                                     sentiment: Dict[str, Any]) -> List[str]:
         """
         Generate actionable recommendations based on insights
         
