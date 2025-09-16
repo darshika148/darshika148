@@ -540,7 +540,7 @@ Focus on patterns, opportunities, or recommendations that would be valuable for 
 
     async def _generate_ai_recommendations(self, insights: List[Dict[str, Any]], 
                                          topics: List[Dict[str, Any]], 
-                                         sentiment: Dict[str, Any]]) -> List[str]:
+                                         sentiment: Dict[str, Any]) -> List[str]:
         """Generate AI-powered recommendations"""
         try:
             if not self.llm_available:
