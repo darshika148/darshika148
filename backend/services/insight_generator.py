@@ -486,7 +486,7 @@ Focus on patterns, opportunities, or recommendations that would be valuable for 
             return insights
 
     async def _generate_content_recommendations(self, topics: List[Dict[str, Any]], 
-                                              sentiment: Dict[str, Any]]) -> List[str]:
+                                              sentiment: Dict[str, Any]) -> List[str]:
         """Generate content-based recommendations"""
         recommendations = []
         
